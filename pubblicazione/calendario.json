@@ -1,0 +1,23 @@
+{
+  "fuso_orario": "Europe/Rome",
+  "post": [
+    {
+      "id": "02-pizza",
+      "quando": "2026-12-31T18:00",
+      "video": "02-pizza.mp4",
+      "copertina": "02-pizza-copertina.jpg",
+      "caption": "You waited 40 minutes for the pizza. You couldn't wait 2 more.\n\nMelted cheese sticks to the roof of your mouth and keeps heating it. The top layer cooks, blisters and peels.\nThe good news: your mouth heals faster than your skin. Most small burns are gone in about a week.\n\nStill hurts after a week? Let a dentist look at it.\n\nSend this to the one who never lets it cool down.\n\nSources: Healthline, Cleveland Clinic, Colgate, Caterina 1997 (heat sensor), PMC8394648 (mouth healing). For learning, not medical advice.\n\n#humanbody #science #pizza",
+      "etichetta_ia": false,
+      "primo_commento": ""
+    },
+    {
+      "id": "03-mosquito",
+      "quando": "2027-01-01T18:00",
+      "video": "03-mosquito.mp4",
+      "copertina": "03-mosquito-copertina.jpg",
+      "caption": "It isn't one needle. It's six, folded inside a sheath.\n\nTwo saw. Two hold the skin open. One drinks. One spits saliva into you, and that saliva is what makes you itch.\nScratching seems to set off more alarm cells (seen in mice), so it itches again.\n\nFever, or swelling that keeps spreading? See a doctor.\n\nSend this to the person mosquitoes always pick first.\n\nSources: NPR, CDC, NC State University, University of Pittsburgh. For learning, not medical advice.\n\n#humanbody #science #mosquito",
+      "etichetta_ia": false,
+      "primo_commento": ""
+    }
+  ]
+}
