@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-30T17:35:23Z",
+  "letto_il": "2026-12-30T22:44:38Z",
   "account": {
     "username": "corpixel.body",
     "follower": 0,
@@ -14,15 +14,15 @@
       "permalink": "https://www.instagram.com/reel/DhlJedBtgCV/",
       "pubblicato_il": "2026-12-30T17:06:12+0000",
       "tipo": "REELS",
-      "like": 0,
-      "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 96,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 0,
-      "tempo_medio_ms": 11699,
-      "abbandono_3s": 0
+      "like": 11,
+      "commenti": 2,
+      "copertura": 1180,
+      "visualizzazioni": 1456,
+      "salvataggi": 2,
+      "condivisioni": 2,
+      "interazioni": 17,
+      "tempo_medio_ms": 10927,
+      "abbandono_3s": 39
     }
   ],
   "errore": null
