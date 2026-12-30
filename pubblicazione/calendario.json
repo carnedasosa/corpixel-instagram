@@ -2,6 +2,15 @@
   "fuso_orario": "Europe/Rome",
   "post": [
     {
+      "id": "01-toe",
+      "quando": "2026-12-30T18:00",
+      "video": "01-toe.mp4",
+      "copertina": "01-toe-copertina.jpg",
+      "caption": "You stub your toe once, but it hurts twice.\n\nThe sharp pain travels on fast nerves. The dull ache takes slower ones, about 10 times slower, so it shows up late.\nAnd grabbing your toe really helps: touch turns the pain down.\n\nCan't put weight on it, or the toe looks crooked? Get it checked.\n\nSend this to the person with a favorite corner.\n\nSources: Michigan State University, Cleveland Clinic, The Scientist. For learning, not medical advice.\n\n#humanbody #science #pixelart",
+      "etichetta_ia": false,
+      "primo_commento": ""
+    },
+    {
       "id": "02-pizza",
       "quando": "2026-12-31T18:00",
       "video": "02-pizza.mp4",
