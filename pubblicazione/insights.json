@@ -1,14 +1,29 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-31T16:40:39Z",
+  "letto_il": "2026-12-31T17:06:20Z",
   "account": {
     "username": "corpixel.body",
     "follower": 0,
     "seguiti": 0,
-    "post": 1
+    "post": 2
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "17996794419094668",
+      "permalink": "https://www.instagram.com/reel/DhnuSTSBQt7/",
+      "pubblicato_il": "2026-12-31T17:06:10+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0,
+      "tempo_medio_ms": 0,
+      "abbandono_3s": 0
+    },
     {
       "media_id": "18124530173067121",
       "permalink": "https://www.instagram.com/reel/DhlJedBtgCV/",
