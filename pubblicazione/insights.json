@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2027-01-01T21:35:23Z",
+  "letto_il": "2027-01-02T03:22:11Z",
   "account": {
     "username": "corpixel.body",
     "follower": 0,
@@ -16,13 +16,13 @@
       "tipo": "REELS",
       "like": 3,
       "commenti": 0,
-      "copertura": 1138,
-      "visualizzazioni": 1377,
+      "copertura": 1150,
+      "visualizzazioni": 1387,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 4,
-      "tempo_medio_ms": 12676,
-      "abbandono_3s": 28.1
+      "tempo_medio_ms": 12681,
+      "abbandono_3s": 28.4
     },
     {
       "media_id": "17963370681316070",
